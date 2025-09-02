@@ -10,4 +10,6 @@ class TaskMasterApplicationTests {
 	void contextLoads() {
 	}
 
+	//no data
+
 }
